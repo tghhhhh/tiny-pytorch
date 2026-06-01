@@ -1,4 +1,4 @@
-# PyTorch Starter
+# tiny-pytorch
 
 A small PyTorch learning project with two examples:
 
